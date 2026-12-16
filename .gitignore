@@ -1,0 +1,5 @@
+pyth
+data/raw/
+data/interim/
+pipeline/.venv/
+_pycache_/
